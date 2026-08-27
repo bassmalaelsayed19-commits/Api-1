@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <span>Recipe Finder</span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="filter-section" aria-labelledby="choose-type">
+        <h1 id="choose-type">Choose a type</h1>
+        <div class="filters" id="filters" role="group" aria-label="Recipe types"></div>
+      </section>
+
+      <section class="recipes-section" aria-labelledby="recipes-title">
+        <h2 id="recipes-title">Recipes</h2>
+        <p class="status" id="status" role="status">Loading recipes...</p>
+        <div class="recipe-grid" id="recipe-grid"></div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
